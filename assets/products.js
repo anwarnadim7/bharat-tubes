@@ -84,7 +84,7 @@ function cardHTML(p){
       '<h3>'+esc(p.name)+'</h3><p>'+esc(p.short)+'</p>'+
       '<p class="makes"><b>Makes:</b> '+esc(p.makes)+'</p>'+
       '<div class="card-links"><a class="text-link" href="/products/'+p.slug+'">View detailed page →</a>'+
-      '<button class="text-link enquire" data-product="'+esc(p.name)+'">Enquire</button></div>'+
+      '<a class="text-link" href="/enquiry?product='+encodeURIComponent(p.name)+'">Enquire</a></div>'+
       '</div></article>';
   }
 
