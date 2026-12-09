@@ -18,7 +18,6 @@ var PRODUCTS = [
       ],
       specify:['GI or MS (black)','Nominal bore / size (inches or mm)','Class — light, medium or heavy','Preferred make, if any','Quantity — metres, pieces or tonnes','Delivery city']
     },
-,,
 {
       slug:'seamless-pipes-tubes', cat:'seamless', tag:'Seamless', name:'Seamless Pipes & Tubes',
       img:'/assets/img-605833b93f.jpg', alt:'Stacked seamless steel tubes against the sky',
@@ -38,7 +37,6 @@ var PRODUCTS = [
       ],
       specify:['Pipe or tube, and size (OD / NB)','Wall thickness or schedule','Grade — carbon steel / alloy steel / IBR','Length required, if specific','Quantity — metres or tonnes','Delivery city']
     },
-,,
 {
       slug:'boiler-air-heater-tubes', cat:'boiler', tag:'Boiler tubes', name:'Boiler & Air Heater Tubes',
       img:'/assets/img-21862cfb28.jpg', alt:'Large steel tubes stacked in rows',
@@ -58,7 +56,6 @@ var PRODUCTS = [
       ],
       specify:['Boiler tube or air heater tube','Outside diameter and thickness','Length required','Quantity — pieces, metres or tonnes','New manufacture or replacement','Delivery city and timeline']
     },
-,,
 {
       slug:'spiral-large-dia-pipes', cat:'large', tag:'Large diameter', name:'Spiral Welded & Large Dia Pipes',
       img:'/assets/img-40d99d0337.jpg', alt:'Large-diameter steel pipes stored in an open yard',
@@ -77,10 +74,7 @@ var PRODUCTS = [
         ['Government projects','Authorised sourcing with documentation for public works.']
       ],
       specify:['Outside diameter','Wall thickness','Pipe length, if specific','End finish / coating, if specified','Quantity — metres or tonnes','Delivery site and schedule']
-    },
-,,
-,,
-]
+    }
 ];
 function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;');}
 function cardHTML(p){
