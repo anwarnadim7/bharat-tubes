@@ -57,7 +57,7 @@ var PRODUCTS = [
   img:'/assets/product-seamless-tubes.webp', imgW:640, imgH:480, imgPos:'center 65%',
   alt:'Stacked seamless steel tubes against the sky',
   short:'Carbon steel and alloy steel seamless pipes and tubes for high-pressure and high-temperature service.',
-  cardApps:'Steam & boiler service, chemical & pharma plants, power plants',
+  cardApps:'Steam & boiler service, chemical & pharma plants, power plants, hydraulics & engineering',
   makes:['maharashtra-seamless'],
   intro:[
     'Where pressure and temperature rise, welded pipe gives way to seamless. With no weld seam to fail, seamless pipes and tubes are the specified choice for steam, process and hydraulic service.',
@@ -92,7 +92,7 @@ var PRODUCTS = [
   img:'/assets/product-boiler-tubes.webp', imgW:1200, imgH:800, imgPos:'center 55%',
   alt:'Rows of large steel tubes stacked in a warehouse',
   short:'ERW boiler tubes and air heater tubes for boiler manufacturers, power plants and process industries.',
-  cardApps:'Boiler manufacture, retubing & shutdowns, air heaters',
+  cardApps:'Boiler manufacture, retubing & shutdowns, air heaters, chemical & power plants',
   makes:['tata-steel'],
   intro:[
     'A boiler is only as reliable as its tubes. Bharat Tubes supplies ERW boiler tubes and air heater tubes to boiler manufacturers, power plants and process industries that run steam as a way of life.',
@@ -124,7 +124,7 @@ var PRODUCTS = [
 },
 {
   slug:'spiral-large-dia-pipes', cat:'large', tag:'Large diameter', name:'Spiral Welded & Large Diameter Pipes',
-  img:'/assets/product-spiral-pipes.webp', imgW:1200, imgH:900, imgPos:'center 80%',
+  img:'/assets/product-spiral-pipes.webp', imgW:1200, imgH:630, imgPos:'center 55%',
   alt:'Large-diameter steel pipes stored in an open yard',
   short:'Large-diameter and spiral welded pipes for water pipelines, infrastructure and industrial projects.',
   cardApps:'Water pipelines, infrastructure projects, industrial plants',
