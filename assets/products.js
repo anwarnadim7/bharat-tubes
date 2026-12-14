@@ -20,7 +20,7 @@
 var PRODUCTS = [
 {
   slug:'gi-ms-erw-pipes', cat:'erw', tag:'ERW / GI', name:'GI & MS ERW Pipes',
-  img:'/assets/product-erw-pipes.webp', imgW:1200, imgH:600,
+  img:'/assets/product-erw-pipes.webp', imgW:1200, imgH:600, imgPos:'center 55%',
   alt:'Bundles of black ERW steel pipes stacked in a warehouse',
   short:'Galvanised and mild-steel ERW pipes for water supply, construction, scaffolding, fabrication and general engineering.',
   makes:['tata-steel','jindal-star','jindal-hissar','surya-pipes'],
@@ -38,21 +38,22 @@ var PRODUCTS = [
   ],
   industries:['Construction & Infrastructure','Cement','Government','Oil, Gas & Water Supply'],
   specs:[
-    ['Product types','GI (galvanised) and MS (black) ERW pipes'],
-    ['Size range (nominal bore)','Available on request — subject to confirmation'],
-    ['Classes','Light, medium and heavy classes — availability subject to confirmation'],
-    ['Wall thickness','By class — available on request'],
+    ['Product type','GI (galvanised) and MS (black) ERW pipes'],
+    ['Material grade','Available on request — subject to confirmation'],
+    ['Diameter / size range','Nominal bore — available on request — subject to confirmation'],
+    ['Wall thickness','By class — available on request — subject to confirmation'],
+    ['Schedule or class','Light, medium and heavy classes — availability subject to confirmation'],
+    ['Applicable standards','Available on request — subject to confirmation'],
+    ['Length','Available on request — subject to confirmation'],
     ['Coating','GI pipes are zinc-coated for corrosion resistance; coating details subject to confirmation'],
-    ['Grades','Available on request — subject to confirmation'],
-    ['Standards','Available on request — subject to confirmation'],
-    ['Lengths','Available on request — subject to confirmation'],
-    ['End finish','Available on request — subject to confirmation']
+    ['End finish','Available on request — subject to confirmation'],
+    ['Availability','Available on request — subject to confirmation']
   ],
   specify:['GI or MS (black)','Nominal bore / size (inches or mm)','Class — light, medium or heavy','Preferred make, if any','Quantity — metres, pieces or tonnes','Delivery city']
 },
 {
   slug:'seamless-pipes-tubes', cat:'seamless', tag:'Seamless', name:'Seamless Pipes & Tubes',
-  img:'/assets/product-seamless-tubes.webp', imgW:640, imgH:480,
+  img:'/assets/product-seamless-tubes.webp', imgW:640, imgH:480, imgPos:'center 65%',
   alt:'Stacked seamless steel tubes against the sky',
   short:'Carbon steel and alloy steel seamless pipes and tubes for high-pressure and high-temperature service.',
   makes:['maharashtra-seamless'],
@@ -70,20 +71,23 @@ var PRODUCTS = [
   ],
   industries:['Power & Boilers','Chemicals & Pharma','Paper Mills','Sugar'],
   specs:[
-    ['Product types','Carbon steel and alloy steel seamless pipes and tubes'],
-    ['Size range (OD / nominal bore)','Available on request — subject to confirmation'],
-    ['Wall thickness / schedule','Available on request — subject to confirmation'],
-    ['Grades','Carbon steel and alloy steel, including grades for boiler and steam service — confirmed against your specification'],
-    ['Standards','Available on request — subject to confirmation'],
-    ['Lengths','Available on request — subject to confirmation'],
+    ['Product type','Carbon steel and alloy steel seamless pipes and tubes'],
+    ['Material grade','Carbon steel and alloy steel, including grades for boiler and steam service — confirmed against your specification'],
+    ['Diameter / size range','Outside diameter / nominal bore — available on request — subject to confirmation'],
+    ['Wall thickness','Available on request — subject to confirmation'],
+    ['Schedule or class','Available on request — subject to confirmation'],
+    ['Applicable standards','Available on request — subject to confirmation'],
+    ['Length','Available on request — subject to confirmation'],
+    ['Coating','Available on request — subject to confirmation'],
     ['End finish','Available on request — subject to confirmation'],
+    ['Availability','Available on request — subject to confirmation'],
     ['Documentation','Datasheets available on request; ask about mill test certificates']
   ],
   specify:['Pipe or tube, and size (OD / NB)','Wall thickness or schedule','Grade — carbon steel / alloy steel / boiler service','Length required, if specific','Quantity — metres or tonnes','Delivery city']
 },
 {
   slug:'boiler-air-heater-tubes', cat:'boiler', tag:'Boiler tubes', name:'Boiler & Air Heater Tubes',
-  img:'/assets/product-boiler-tubes.webp', imgW:1200, imgH:800,
+  img:'/assets/product-boiler-tubes.webp', imgW:1200, imgH:800, imgPos:'center 55%',
   alt:'Rows of large steel tubes stacked in a warehouse',
   short:'ERW boiler tubes and air heater tubes for boiler manufacturers, power plants and process industries.',
   makes:['tata-steel'],
@@ -101,20 +105,23 @@ var PRODUCTS = [
   ],
   industries:['Power & Boilers','Sugar','Paper Mills','Chemicals & Pharma'],
   specs:[
-    ['Product types','ERW boiler tubes and air heater tubes'],
-    ['Outside diameter range','Available on request — subject to confirmation'],
+    ['Product type','ERW boiler tubes and air heater tubes'],
+    ['Material grade','Grades for boiler and steam service — confirmed against your specification'],
+    ['Diameter / size range','Outside diameter — available on request — subject to confirmation'],
     ['Wall thickness','Available on request — subject to confirmation'],
-    ['Grades','Grades for boiler and steam service — confirmed against your specification'],
-    ['Standards','Available on request — subject to confirmation'],
-    ['Lengths','Available on request — subject to confirmation'],
+    ['Schedule or class','Available on request — subject to confirmation'],
+    ['Applicable standards','Available on request — subject to confirmation'],
+    ['Length','Available on request — subject to confirmation'],
+    ['Coating','Available on request — subject to confirmation'],
     ['End finish','Available on request — subject to confirmation'],
+    ['Availability','Available on request — subject to confirmation'],
     ['Documentation','Datasheets available on request; ask about mill test certificates']
   ],
   specify:['Boiler tube or air heater tube','Outside diameter and thickness','Length required','Quantity — pieces, metres or tonnes','New manufacture or replacement','Delivery city and timeline']
 },
 {
   slug:'spiral-large-dia-pipes', cat:'large', tag:'Large diameter', name:'Spiral Welded & Large Diameter Pipes',
-  img:'/assets/product-spiral-pipes.webp', imgW:1200, imgH:900,
+  img:'/assets/product-spiral-pipes.webp', imgW:1200, imgH:900, imgPos:'center 68%',
   alt:'Large-diameter steel pipes stored in an open yard',
   short:'Large-diameter and spiral welded pipes for water pipelines, infrastructure and industrial projects.',
   makes:[], /* none confirmed — label reads 'Makes confirmed on enquiry' */
@@ -132,14 +139,16 @@ var PRODUCTS = [
   ],
   industries:['Construction & Infrastructure','Oil, Gas & Water Supply','Government','Cement'],
   specs:[
-    ['Product types','Spiral welded and large-diameter steel pipes'],
-    ['Outside diameter range','Available on request — subject to confirmation'],
+    ['Product type','Spiral welded and large-diameter steel pipes'],
+    ['Material grade','Available on request — subject to confirmation'],
+    ['Diameter / size range','Outside diameter — available on request — subject to confirmation'],
     ['Wall thickness','Available on request — subject to confirmation'],
-    ['Grades','Available on request — subject to confirmation'],
-    ['Standards','Available on request — subject to confirmation'],
-    ['Coating / lining','Available on request — subject to confirmation'],
-    ['Lengths','Available on request — subject to confirmation'],
-    ['End finish','Plain or bevelled ends — subject to confirmation']
+    ['Schedule or class','Available on request — subject to confirmation'],
+    ['Applicable standards','Available on request — subject to confirmation'],
+    ['Length','Available on request — subject to confirmation'],
+    ['Coating','Coating / lining — available on request — subject to confirmation'],
+    ['End finish','Plain or bevelled ends — subject to confirmation'],
+    ['Availability','Available on request — subject to confirmation']
   ],
   specify:['Outside diameter','Wall thickness','Pipe length, if specific','End finish / coating, if specified','Quantity — metres or tonnes','Delivery site and schedule']
 }

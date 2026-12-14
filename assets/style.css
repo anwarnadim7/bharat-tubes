@@ -512,3 +512,42 @@ footer address{font-style:normal;line-height:1.65}
 .foot-makes{font-size:.92rem}
 .spec-table tbody tr:nth-child(even) td{background:var(--bg)}
 @media (max-width:640px){.spec-table th,.spec-table td{padding:11px 13px}.spec-table th{width:42%}}
+
+/* ---------- final refinement (14 Dec 2026) ---------- */
+/* Hero: tighter composition and type scale for the new headline;
+   primary CTA (Request a Quote) carries the light button. */
+.hero .wrap{padding:96px 0 88px}
+.hero h1{font-size:clamp(2.55rem,5vw,4.15rem);line-height:1.05;letter-spacing:-.02em;max-width:17ch}
+.hero p.sub{font-size:1.18rem;max-width:40rem}
+.hero .hero-cta{margin-top:34px}
+.hero .hero-cta .btn{min-height:56px;padding:15px 34px}
+.hero-products{margin-top:36px}
+/* Section spacing rhythm */
+.section{padding:80px 0}
+.sec-head .lede{margin-top:14px}
+.grid,.grid-3{gap:24px}
+/* Product-card text hierarchy */
+.card-body{gap:9px}
+.card-body h3{font-size:1.32rem;line-height:1.18}
+.card p{line-height:1.55}
+.card .makes{margin-top:4px}
+.card .card-links{padding-top:12px}
+/* Spec tables: consistent label column across all four products */
+.spec-table th{width:36%}
+.spec-table td{line-height:1.5}
+/* Contact: comfortable tap targets on branch cards */
+.branch a.tel{min-height:44px;display:flex;align-items:center}
+.branch .dir-link{min-height:44px;display:inline-flex;align-items:center}
+/* Form: guarantee >=16px input text (no iOS focus zoom), roomier fields */
+input,select,textarea{font-size:16px}
+.field{margin-bottom:18px}
+@media (max-width:680px){
+  .hero .wrap{padding:60px 0 56px}
+  .hero h1{font-size:2.4rem}
+  .hero .hero-cta .btn{width:100%}
+  .section{padding:54px 0}
+  form.quote{padding:26px 20px}
+  .form-btns .btn{min-height:56px}
+  input,select,textarea{min-height:54px}
+  .spec-table th{width:42%}
+}
