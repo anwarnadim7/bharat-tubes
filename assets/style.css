@@ -551,3 +551,74 @@ input,select,textarea{font-size:16px}
   input,select,textarea{min-height:54px}
   .spec-table th{width:42%}
 }
+
+/* ---------- visual QA fixes (14 Dec 2026) ---------- */
+/* 12. Homepage hero: headline, supporting text and both CTAs sit
+   comfortably in the first view at desktop heights. */
+.hero .wrap{padding:72px 0 74px}
+.hero h1{font-size:clamp(2.5rem,4.6vw,3.9rem);margin-top:20px}
+.hero p.sub{margin-top:18px}
+.hero .hero-cta{margin-top:30px}
+.hero-products{margin-top:30px}
+/* 11. Inner-page hero tighter (all phero pages); contact section spacing. */
+.phero .wrap{padding:46px 0 50px}
+.phero h1{font-size:clamp(2.05rem,4vw,3.05rem)}
+.phero p{margin-top:13px}
+.phero .hero-cta{margin-top:24px}
+.crumbs{margin-bottom:14px}
+.section.flush-b{padding-bottom:20px}
+.quote-sec{padding:66px 0}
+/* 2. Product-card applications line fills the equal-height stretch. */
+.card .card-apps{font-size:.93rem}
+.card .card-apps b{color:var(--navy)}
+/* 3. Manufacturer logo row: intentional 4 + 4 grid, no orphan tile. */
+.brand-row{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;
+  max-width:880px;margin-inline:auto}
+.brand-row .brand{width:auto}
+/* 4. Photo-slot placeholder: deliberate panel, same size as photo tiles. */
+.slot.placeholder .slot-media{flex-direction:column;gap:8px;
+  outline:2px dashed var(--line-2);outline-offset:-12px;
+  text-transform:none;letter-spacing:0}
+.slot-icon{width:44px;height:44px;color:var(--accent)}
+.slot-label{font-weight:800;color:var(--navy);font-size:1.02rem;letter-spacing:.02em}
+.slot-sub{color:var(--muted);font-size:.9rem;font-weight:600}
+/* 5. Final CTA band: balanced padding. */
+.cta-band{padding:40px 48px}
+/* 7. Product detail sidebar stack + talk card; quote-steps assurance card. */
+.detail-aside{display:grid;gap:22px;align-content:start}
+.talk-card{background:var(--navy);color:#dbe6f7;border-radius:var(--radius);padding:28px}
+.talk-card h3{color:#fff}
+.talk-card p{margin-top:9px;color:#b9c8df;font-size:.99rem}
+.talk-row{display:flex;justify-content:space-between;gap:14px;align-items:center;
+  flex-wrap:wrap;padding:13px 0;border-top:1px solid rgba(255,255,255,.18);
+  text-decoration:none;min-height:48px}
+.talk-row:first-of-type{margin-top:16px}
+.talk-row span{color:#8fb8e4;font-weight:700;font-size:.82rem;
+  letter-spacing:.1em;text-transform:uppercase}
+.talk-row b{color:#fff;font-size:1rem;word-break:break-all}
+.talk-row:hover b{text-decoration:underline}
+.talk-branches{border-top:1px solid rgba(255,255,255,.18);padding-top:14px;font-size:.93rem}
+.quote-steps{background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px 28px;margin-top:22px}
+.quote-steps h3{font-size:1.12rem}
+.quote-steps ol{margin:14px 0 0;padding:0;list-style:none;display:grid;gap:13px;counter-reset:qs}
+.quote-steps li{position:relative;padding-left:40px;color:var(--muted);counter-increment:qs}
+.quote-steps li::before{content:counter(qs);position:absolute;left:0;top:0;width:27px;height:27px;
+  border-radius:50%;background:var(--accent-soft);color:var(--navy-3);font-weight:800;
+  display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.quote-steps li b{color:var(--navy)}
+/* 9. Branch cards: directions link pinned to the card bottom. */
+.branch{display:flex;flex-direction:column}
+.branch .dir-link{margin-top:auto;padding-top:16px;align-self:flex-start}
+/* 10. Map iframe: full colour, never filtered. */
+.map-wrap iframe{filter:none;opacity:1}
+@media (max-width:680px){
+  .hero .wrap{padding:52px 0 50px}
+  .hero h1{font-size:2.35rem}
+  .phero .wrap{padding:38px 0 42px}
+  .quote-sec{padding:48px 0}
+  .section.flush-b{padding-bottom:14px}
+  .brand-row{grid-template-columns:repeat(2,1fr)}
+  .brand-row .brand{width:auto;height:88px;padding:13px 14px}
+  .cta-band{padding:30px 24px}
+}

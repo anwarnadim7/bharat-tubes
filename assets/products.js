@@ -23,6 +23,7 @@ var PRODUCTS = [
   img:'/assets/product-erw-pipes.webp', imgW:1200, imgH:600, imgPos:'center 55%',
   alt:'Bundles of black ERW steel pipes stacked in a warehouse',
   short:'Galvanised and mild-steel ERW pipes for water supply, construction, scaffolding, fabrication and general engineering.',
+  cardApps:'Water supply & plumbing, construction & scaffolding, fabrication',
   makes:['tata-steel','jindal-star','jindal-hissar','surya-pipes'],
   intro:[
     'GI and MS ERW pipes are the workhorses of Indian industry — the pipes that carry water into buildings, form scaffolding and structures, and feed utility lines in plants of every size. Bharat Tubes has distributed steel pipes from Secunderabad since 1974.',
@@ -56,6 +57,7 @@ var PRODUCTS = [
   img:'/assets/product-seamless-tubes.webp', imgW:640, imgH:480, imgPos:'center 65%',
   alt:'Stacked seamless steel tubes against the sky',
   short:'Carbon steel and alloy steel seamless pipes and tubes for high-pressure and high-temperature service.',
+  cardApps:'Steam & boiler service, chemical & pharma plants, power plants',
   makes:['maharashtra-seamless'],
   intro:[
     'Where pressure and temperature rise, welded pipe gives way to seamless. With no weld seam to fail, seamless pipes and tubes are the specified choice for steam, process and hydraulic service.',
@@ -90,6 +92,7 @@ var PRODUCTS = [
   img:'/assets/product-boiler-tubes.webp', imgW:1200, imgH:800, imgPos:'center 55%',
   alt:'Rows of large steel tubes stacked in a warehouse',
   short:'ERW boiler tubes and air heater tubes for boiler manufacturers, power plants and process industries.',
+  cardApps:'Boiler manufacture, retubing & shutdowns, air heaters',
   makes:['tata-steel'],
   intro:[
     'A boiler is only as reliable as its tubes. Bharat Tubes supplies ERW boiler tubes and air heater tubes to boiler manufacturers, power plants and process industries that run steam as a way of life.',
@@ -121,10 +124,11 @@ var PRODUCTS = [
 },
 {
   slug:'spiral-large-dia-pipes', cat:'large', tag:'Large diameter', name:'Spiral Welded & Large Diameter Pipes',
-  img:'/assets/product-spiral-pipes.webp', imgW:1200, imgH:900, imgPos:'center 68%',
+  img:'/assets/product-spiral-pipes.webp', imgW:1200, imgH:900, imgPos:'center 80%',
   alt:'Large-diameter steel pipes stored in an open yard',
   short:'Large-diameter and spiral welded pipes for water pipelines, infrastructure and industrial projects.',
-  makes:[], /* none confirmed — label reads 'Makes confirmed on enquiry' */
+  cardApps:'Water pipelines, infrastructure projects, industrial plants',
+  makes:[], /* none confirmed — label reads 'Makes: Confirmed on enquiry' */
   intro:[
     'Big pipelines move cities’ water and industries’ process flows. Bharat Tubes supplies spiral welded and large-diameter pipes for water pipelines, infrastructure and industrial projects, sourced against your project specification.',
     'Large-diameter requirements are project requirements — diameter, wall thickness, length and delivery schedule all matter, and all interact with price. Share your project specification and delivery location, and we will work the sourcing to fit both.'
@@ -194,7 +198,7 @@ function manufacturerName(id){
   return m ? (m.shortName || m.name) : id;
 }
 function makesLabel(p){
-  if (!p.makes || !p.makes.length) return 'Makes confirmed on enquiry';
+  if (!p.makes || !p.makes.length) return 'Confirmed on enquiry';
   return p.makes.map(manufacturerName).join(', ');
 }
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');}
@@ -204,6 +208,7 @@ function cardHTML(p){
     '<img src="'+p.img+'" alt="" width="'+p.imgW+'" height="'+p.imgH+'" loading="lazy"></a>'+
     '<div class="card-body"><span class="tag">'+esc(p.tag)+'</span>'+
     '<h3><a href="/products/'+p.slug+'">'+esc(p.name)+'</a></h3><p>'+esc(p.short)+'</p>'+
+    '<p class="card-apps"><b>Applications:</b> '+esc(p.cardApps)+'</p>'+
     '<p class="makes"><b>Makes:</b> '+esc(makesLabel(p))+'</p>'+
     '<div class="card-links"><a class="text-link" href="/products/'+p.slug+'">View product</a>'+
     '<a class="text-link" href="/enquiry?product='+encodeURIComponent(p.slug)+'">Request a quote</a></div>'+
