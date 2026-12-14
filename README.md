@@ -87,4 +87,19 @@ selected. A plain product name in the parameter is also accepted.
   pending integration (see `assets/site.js` header comment).
 - Footer carries the concept credit and demo disclaimer on every page.
 
-See `../audit-findings-14-dec-2026.md` and `../verification-checklist-14-dec-2026.md`.
+## Pending integration (not yet built)
+
+- **Quotation form backend** — no endpoint exists. The form composes a WhatsApp
+  message or email for the visitor to send; it never shows a fake success state.
+  Still needed: submission endpoint, server-side validation, spam protection
+  beyond the client-side honeypot, and enquiry routing/recipient workflow.
+- **File upload** — the document field is UI only. WhatsApp cannot carry the
+  attachment from the form; the microcopy tells visitors to attach the file in
+  the WhatsApp chat or email. Real upload handling arrives with the backend.
+- **Analytics** — no GA4/Search Console tags are installed.
+- **Canonical domain** — canonicals point at the demo subdomain
+  (bharat-tubes.zpage.in) and must switch on launch.
+
+See `../audit-findings-14-dec-2026.md`, `../round-two-report-14-dec-2026.md`,
+`../final-refinement-report-14-dec-2026.md` and
+`../verification-checklist-14-dec-2026.md`.
