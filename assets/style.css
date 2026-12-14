@@ -18,7 +18,7 @@ html{scroll-behavior:smooth}
 body{margin:0;background:var(--white);color:var(--ink);
   font-family:"Barlow",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
   font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
-img{max-width:100%;display:block}
+img{max-width:100%;height:auto;display:block}
 a{color:inherit}
 .wrap{width:min(1200px,100% - 48px);margin-inline:auto}
 h1,h2,h3,h4{line-height:1.12;margin:0;font-weight:700;letter-spacing:-.012em;color:var(--navy)}
@@ -169,7 +169,7 @@ header.nav{position:sticky;top:0;z-index:90;background:#fff;border-bottom:1px so
 .prod-hero .makes-line{margin-top:20px;color:var(--muted)}
 .prod-hero .makes-line b{color:var(--navy)}
 .prod-hero figure{margin:0}
-.prod-hero figure img{width:100%;aspect-ratio:4/3;max-height:460px;object-fit:cover;border-radius:var(--radius);box-shadow:var(--shadow)}
+.prod-hero figure img{width:100%;height:auto;aspect-ratio:4/3;max-height:460px;object-fit:cover;border-radius:var(--radius);box-shadow:var(--shadow)}
 .prod-hero figcaption{font-size:.88rem;color:var(--faint);margin-top:10px}
 
 /* ---------- cards & grids ---------- */
@@ -181,9 +181,9 @@ header.nav{position:sticky;top:0;z-index:90;background:#fff;border-bottom:1px so
 .card:hover{box-shadow:var(--shadow);transform:translateY(-3px);border-color:var(--line-2)}
 .card[hidden]{display:none}
 .card-media{display:block;overflow:hidden}
-.card-media img{aspect-ratio:16/10;width:100%;object-fit:cover;transition:transform .3s}
+.card-media img{aspect-ratio:16/10;width:100%;height:auto;max-height:300px;object-fit:cover;object-position:center 62%;transition:transform .3s}
 .card:hover .card-media img{transform:scale(1.04)}
-.card-body{padding:24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card-body{padding:22px;display:flex;flex-direction:column;gap:10px;flex:1}
 .card-body h3 a{text-decoration:none;color:var(--navy)}
 .card-body h3 a:hover{color:var(--navy-3);text-decoration:underline;text-underline-offset:3px}
 .tag{align-self:flex-start;background:var(--accent-soft);color:var(--navy-3);font-weight:700;
