@@ -190,7 +190,11 @@
   }
   document.querySelectorAll('form.quote').forEach(wireQuoteForm);
 
-  /* ---------- pre-select product (?product=... or data-product) ---------- */
+  /* ---------- pre-select product (?product=<slug> or data-product) ----------
+     Product cards and related-product links point to
+     /enquiry?product=<slug> (e.g. ?product=seamless-pipes-tubes); each
+     option carries that slug in data-slug. A plain product name in the
+     parameter is also accepted, for links shared before slugs were used. */
   var want = new URLSearchParams(window.location.search).get('product');
   document.querySelectorAll('form.quote').forEach(function (form) {
     var sel = form.querySelector('[name="product"]');
@@ -198,7 +202,9 @@
     var target = want || form.getAttribute('data-product');
     if (!target) return;
     for (var i = 0; i < sel.options.length; i++) {
-      if (sel.options[i].text === target || sel.options[i].value === target) {
+      var opt = sel.options[i];
+      if (opt.getAttribute('data-slug') === target ||
+          opt.text === target || opt.value === target) {
         sel.selectedIndex = i;
         break;
       }
