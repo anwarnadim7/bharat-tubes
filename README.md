@@ -20,6 +20,50 @@ Routes are unchanged from the previous demo, so no redirects are needed.
 
   `build.py` reads `PRODUCTS`/`PRINCIPALS` from `assets/products.js` via Node, so Node
   must be available. It rewrites all 12 HTML files and `sitemap.xml`.
+
+## Manufacturer data — single source of truth
+
+`PRINCIPALS` in `assets/products.js` is the **only** place manufacturer names,
+logos and verification status live. Each entry has an `id` and a `status`:
+`confirmed` (named on the company's own website) or
+`subject-to-confirmation` (logo in demo material only — always labelled
+wherever it appears, never listed as a product make). Each product's `makes`
+is a list of manufacturer ids into that table. Homepage, product pages,
+principals, about, why-choose-us, the contact FAQ and the footer all generate
+their manufacturer mentions from this data — never hardcode a manufacturer
+name in page copy, or the site can contradict itself. To confirm or remove a
+manufacturer, edit `PRINCIPALS` (and any product `makes` ids), regenerate,
+and every page updates together.
+
+## Product images — replacing with company photography
+
+Each product has its own image; the hero/warehouse photographs are never used
+as product images. To swap in real Bharat Tubes photographs, replace the file
+(same name, WebP) or point `img` in `assets/products.js` at the new file and
+regenerate:
+
+| Product | File | Current size |
+|---|---|---|
+| GI & MS ERW Pipes | `assets/product-erw-pipes.webp` | 1200×600 |
+| Seamless Pipes & Tubes | `assets/product-seamless-tubes.webp` | 640×480 |
+| Boiler & Air Heater Tubes | `assets/product-boiler-tubes.webp` | 1200×800 |
+| Spiral Welded & Large Diameter Pipes | `assets/product-spiral-pipes.webp` | 1200×900 |
+
+Supply replacements at **1200×800 (3:2)** or larger. Display cropping is
+consistent regardless of source ratio (cards 16:10, product hero 4:3, both
+`object-fit: cover`), so keep the subject centred. Update `imgW`/`imgH`/`alt`
+in `assets/products.js` when dimensions change. Section photographs
+(`hero-pipe-warehouse*.webp`, `warehouse-pipe-bundles.webp`,
+`stockyard-large-pipes.webp`, `dispatch-pipe-yard.webp`) are illustrative
+slots labelled as such on the page.
+
+## Enquiry pre-selection
+
+Product cards and related-product links point to `/enquiry?product=<slug>`
+(e.g. `/enquiry?product=seamless-pipes-tubes`); `assets/site.js` reads the
+parameter and pre-selects the matching form option (options carry the slug in
+`data-slug`). Product pages embed the same form with the product already
+selected. A plain product name in the parameter is also accepted.
 - `assets/style.css` — design system (deep navy / steel grey, Barlow via Google Fonts).
 - `assets/site.js` — mobile drawer, Products dropdown, product filter, quotation form.
 - `assets/*.webp` — optimised photographs and manufacturer logos. All photographs are
